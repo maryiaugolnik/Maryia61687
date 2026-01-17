@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Uczelnia Varsovia</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+/* ========= LIGHT MODE (default) ========= */
+:root {
+--bg-main: #f6f1eb;
+--bg-header: #4b2e1e;
+--text-main: #2a1a12;
+--gold: #c9a24d;
+--hero-bg: rgba(75,46,30,0.85);
+}
+
+/* ========= DARK MODE ========= */
+body.dark {
+--bg-main: #1e1a17;
+--bg-header: #2a1a12;
+--text-main: #f6f1eb;
+--hero-bg: rgba(0,0,0,0.65);
+}
+
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+background: var(--bg-main);
+color: var(--text-main);
+font-family: 'Montserrat', sans-serif;
+transition: background 0.4s ease, color 0.4s ease;
+}
+
+/* ========= HEADER ========= */
+header {
+background: var(--bg-header);
+padding: 30px 60px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+.logo svg {
+height: 60px;
+}
+
+/* ========= TOGGLE ========= */
+.toggle {
+border: 1px solid var(--gold);
+background: transparent;
+color: var(--gold);
+padding: 8px 18px;
+letter-spacing: 2px;
+cursor: pointer;
+font-size: 12px;
+transition: all 0.3s ease;
+}
+
+.toggle:hover {
+background: var(--gold);
+color: var(--bg-header);
+}
+
+/* ========= HERO ========= */
+.hero {
+padding: 120px 60px;
+text-align: center;
+background: linear-gradient(var(--hero-bg), var(--hero-bg));
+}
+
+.hero h1 {
+font-family: 'Playfair Display', serif;
+font-size: 52px;
+letter-spacing: 3px;
+margin-bottom: 20px;
+}
+
+.hero p {
+max-width: 600px;
+margin: 0 auto;
+font-size: 18px;
+line-height: 1.6;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">
+<svg viewBox="0 0 420 90" xmlns="http://www.w3.org/2000/svg">
+<text x="0" y="60" font-size="72" font-family="Playfair Display" fill="#c9a24d">V</text>
+<text x="70" y="55" font-size="42" letter-spacing="6" font-family="Playfair Display" fill="#c9a24d">
+VARSOVIA
+</text>
+<text x="74" y="78" font-size="14" letter-spacing="3" font-family="Montserrat" fill="#f6f1eb">
+UCZELNIA W WARSZAWIE
+</text>
+</svg>
+</div>
+
+<button class="toggle" onclick="toggleMode()">MODE</button>
+</header>
+
+<section class="hero">
+<h1>Excellence & Tradition</h1>
+<p>
+Varsovia łączy akademicką tradycję z nowoczesnymi rozwiązaniami cyfrowymi.
+</p>
+</section>
+
+<script>
+function toggleMode() {
+document.body.classList.toggle("dark");
+}
+</script>
+
+</body>
+</html>
